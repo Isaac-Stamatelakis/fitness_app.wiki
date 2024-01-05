@@ -3,7 +3,6 @@ Welcome to my wiki! This is an app I made for to learn flutter. Users can create
 Checkout this demo gif, or view feature demos below
 [Gif Demo](https://github.com/Isaac-Stamatelakis/fitness_app/wiki/gif)
 <br>
-[[https://github.com/Isaac-Stamatelakis/fitness_app/blob/master/2024-01-05-14-54-37.gif|alt=octocat]]
 ## Features
 ### Customizable Exercises
 ### Customizable Exercise Variations
