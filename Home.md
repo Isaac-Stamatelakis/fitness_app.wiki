@@ -9,3 +9,4 @@ Checkout a quick demo video at youtube.com/link!<br>
 ### Fully Customize Your Training Plans
 ### Record Your Training Sessions
 ### Modify Your Current Training Sesssions
+### View Old Training Sessions
