@@ -7,6 +7,7 @@ Checkout a quick demo video at youtube.com/link!<br>
 ### Select Preset Exercises
 ### Preset Training Plans
 ### Fully Customize Your Training Plans
+### View, Modify and Re-Use Old Training Plans
 ### Record Your Training Sessions
 ### Modify Your Current Training Sesssions
 ### View Old Training Sessions
