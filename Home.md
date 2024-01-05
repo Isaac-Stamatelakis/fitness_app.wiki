@@ -5,3 +5,7 @@ Checkout a quick demo video at youtube.com/link!<br>
 ### Preset Exercises
 ### Customizable Exercises
 ### Customizable Exercise Variations
+### Preset Training Plans
+### Fully Customizable Training Plans
+### Record Training Sessions
+### Modify Current Training Sesssions
