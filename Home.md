@@ -2,6 +2,6 @@
 Checkout a quick demo video at youtube.com/link!<br>
 
 ### Features
-#Preset Exercises
-#Customizable Exercises
-#Customizable Exercise Variations
+# Preset Exercises
+# Customizable Exercises
+# Customizable Exercise Variations
