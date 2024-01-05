@@ -6,6 +6,6 @@ Checkout a quick demo video at youtube.com/link!<br>
 ### Customizable Exercise Variations
 ### Select Preset Exercises
 ### Preset Training Plans
-### Fully Customizable Training Plans
-### Record Training Sessions
-### Modify Current Training Sesssions
+### Fully Customize Your Training Plans
+### Record Your Training Sessions
+### Modify Your Current Training Sesssions
