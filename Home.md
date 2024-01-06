@@ -4,7 +4,7 @@ Checkout this demo gif [Gif Demo](https://github.com/Isaac-Stamatelakis/fitness_
 
 ## Features
 ### Customizable Exercises
-
+[[https://github.com/Isaac-Stamatelakis/fitness_app/blob/master/gif/add_exercise.gif|alt=octocat]]
 ### Customizable Exercise Variations
 Small variations of exercises can be added by the User. For example, 60 degrees incline dumbell bench press vs 45 degrees incline dumbell bench press.
 ### Select Preset Exercises
