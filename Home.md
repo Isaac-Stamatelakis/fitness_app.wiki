@@ -7,7 +7,9 @@ Checkout this demo gif [Gif Demo](https://github.com/Isaac-Stamatelakis/fitness_
 ### Customizable Exercise Variations
 Small variations of exercises can be added by the User. For example, 60 degrees incline dumbell bench press vs 45 degrees incline dumbell bench press.
 ### Select Preset Exercises
+Users can select from around 40 common exercises
 ### Preset Training Plans
+Users can select from the following common training plans: Push/Pull/Legs, Upper/Lower, and the infamous BroSplit.
 ### Fully Customize Your Training Plans
 ### View, Modify and Re-Use Old Training Plans
 ### Record Your Training Sessions
