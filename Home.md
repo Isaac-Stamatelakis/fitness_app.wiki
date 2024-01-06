@@ -11,6 +11,7 @@ Users can select from around 40 common exercises
 ### Preset Training Plans
 Users can select from the following common training plans: Push/Pull/Legs, Upper/Lower, and the infamous BroSplit.
 ### Fully Customize Your Training Plans
+Users can change their training plans at any time, modify the presets or create their own training plans from scratch.
 ### View, Modify and Re-Use Old Training Plans
 ### Record Your Training Sessions
 ### Modify Your Current Training Sesssions
