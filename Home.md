@@ -2,7 +2,7 @@
 Welcome to my wiki! This is an app I made for to learn flutter. Key features: Users can create fully customizable training plans, add their own exercises, add their own exercise variations, track and modify their training sessions on the fly, and review old training sessions to see how far they have come.
 Checkout this demo gif [Gif Demo](https://github.com/Isaac-Stamatelakis/fitness_app/wiki/Main-Gif-Demo) or view feature demos below.
 
-## Features
+## Features Demos
 ### Customizable Exercises
 [[https://github.com/Isaac-Stamatelakis/fitness_app/blob/master/gif/add_exercise.gif|alt=octocat]]
 ### Customizable Exercise Variations
