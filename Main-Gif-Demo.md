@@ -1,1 +1,1 @@
-[[https://github.com/Isaac-Stamatelakis/fitness_app/blob/master/2024-01-05-14-54-37.gif|alt=octocat]]
+[[https://github.com/Isaac-Stamatelakis/fitness_app/blob/master/gif/main_gif.gif)|alt=octocat]]
